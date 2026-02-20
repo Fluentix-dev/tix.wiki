@@ -6,4 +6,4 @@ const module io = get "io";
 io.logln("Hello, World!");
 ```
 
-This is how `Hello, World!` works in `tix`, redirect to these links to learn more about how this code works:
+This is how `Hello, World!` works in `tix`. To run, read [How to use Tix?](https://github.com/Fluentix-dev/tix/wiki/How-to-use-Tix) and follow the instructions. Redirect to these links to learn more about how this code works:
