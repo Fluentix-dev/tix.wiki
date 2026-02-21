@@ -1,0 +1,1 @@
+A project by [Fluentix](https://fluentix.dev), documentation by [Infinity](https://github.com/iaminfinityiq)
