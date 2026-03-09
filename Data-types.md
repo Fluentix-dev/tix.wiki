@@ -8,3 +8,4 @@ Tix supports multiple data types, including the basic ones:
 6. `function`: Represents a function (not implemented, base data type for built-in functions)
 7. `builtin_func`: Represents a built-in function in `tix`
 8. `module`: Represents a module in `tix`
+9. `type`: Represents a type in `tix`
