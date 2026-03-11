@@ -5,7 +5,7 @@ Tix supports multiple data types, including the basic ones:
 3. [`string`](https://github.com/Fluentix-dev/tix/wiki/Strings): Represents a string
 4. [`boolean`](https://github.com/Fluentix-dev/tix/wiki/Booleans): Represents a boolean, with `2` different value: `true` and `false`
 5. [`null_type`](https://github.com/Fluentix-dev/tix/wiki/Null): Represents a `null` value
-6. `function`: Represents a function (not implemented, base data type for built-in functions)
+6. [`function`](https://github.com/Fluentix-dev/tix/wiki/Functions): Represents a function (not implemented, base data type for built-in functions)
 7. `builtin_func`: Represents a built-in function in `tix`
 8. `module`: Represents a module in `tix`
 9. `type`: Represents a type in `tix`
