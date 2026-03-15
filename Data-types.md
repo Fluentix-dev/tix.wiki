@@ -9,3 +9,5 @@ Tix supports multiple data types, including the basic ones:
 7. [`builtin_func`](https://github.com/Fluentix-dev/tix/wiki/Built%E2%80%90in-functions): Represents a built-in function in `tix`
 8. [`module`](https://github.com/Fluentix-dev/tix/wiki/Modules): Represents a module in `tix`
 9. [`type`](https://github.com/Fluentix-dev/tix/wiki/Types): Represents a type in `tix`
+
+Please do note that arithmetic operations on number data types may wrap around or causing unexpected results, these behaviors are the same as C++'s behavior.
