@@ -1,3 +1,3 @@
 After reading all of the [Data types](https://github.com/Fluentix-dev/tix/wiki/Data-types) section, you might be wondering what function calls are (as shown in the [built-in functions](https://github.com/Fluentix-dev/tix/wiki/Built%E2%80%90in-functions) section). So we are going to dive in what they are.
 
-Basically, a function call just activates the function being called, using the arguments provided, which will perform the task it holds. So for example, the `logln` function which comes from the `io` module prints the arguments inside it and prints a newline.
+Basically, a [function](https://github.com/Fluentix-dev/tix/wiki/Functions) call just activates the [function](https://github.com/Fluentix-dev/tix/wiki/Functions) being called, using the arguments provided, which will perform the task it holds. So for example, the `logln` function which comes from the `io` module prints the arguments inside it and prints a newline.
