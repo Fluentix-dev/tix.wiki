@@ -1,2 +1,2 @@
 # `function` data type
-This data type acts as a **base** type for functions.
+This data type acts as a **base** type for functions. A function when [called](https://github.com/Fluentix-dev/tix/wiki/Function-calls), performs a specific task using the arguments provided for you. For example, the `logln` function (which comes from the `io` module) will print whatever is in the arguments list, and then prints a newline
