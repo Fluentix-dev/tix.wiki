@@ -1,14 +1,14 @@
 # Data types
 
-We refer to those data types as **primitive data types** because they are *built-in* to the language itself.
+We refer to those data types as **pre-defined data types** because they are *built-in* to the language itself.
 
-All primitive data types has different purposes and uses, but some share the same behaviors. There are 3 types of data type behaviors including:
+All pre-defined data types has different purposes and uses, but some share the same behaviors. There are 3 types of data type behaviors including:
 - Comparable: data types that can do comparison operations: `==`, `!=`;
 - Addable: data types that extends the behaviors of *Comparison* and now be able to do addition (`+`) operator (often for *joining*);
 - Math: data types that extends the *Comparison* behavior and can do additional **mathematical** operations: `+`, `-`, `*`, `/`, `%`;
 
 
-Those are the 9 primitive data types Tix provides (*as of 18/3/2026*):
+Those are the 9 pre-defined data types Tix provides (*as of 18/3/2026*):
 1. [`int`](https://github.com/Fluentix-dev/tix/wiki/Integers): Represents an integer value with a range of `-2^63` up until `2^63 - 1` (guaranteed at least 64 bits, may vary). This is the equivalence of C++'s `long long` data type. - *Math*
 2. [`double`](https://github.com/Fluentix-dev/tix/wiki/Doubles): Represents a floating point value with the maximum of approximately `1.7976931348623157 * 10^308`, and the smallest positive value is approximately `4.9 * 10^-324`. This is the equivalence of C++'s `double` data type. - *Math*
 3. [`string`](https://github.com/Fluentix-dev/tix/wiki/Strings): Represents a string. - *Addable*
